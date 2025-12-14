@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion d'un panier</title>
+    <style>
+       
+        li{
+            margin:5px 0;
+        }
+        button{
+            margin-left:5px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Panier</h2>
+   <input type="text" id="nomprod" placeholder="Nom du produit"><br>
+   <input type="number" id="qntprod" placeholder="Quantité" min="1">  <br>
+  <button id="addbtn">Ajouter</button>
+  <p id="panierVide">Le panier est vide</p>
+  <ul id="listprod"></ul>
+  <p>Total des Articles : <span id="total" >0</span></p>
+  <script src="TP2_JS.js"></script>
+</body>
+</html>
